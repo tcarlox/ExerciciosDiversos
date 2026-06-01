@@ -1,0 +1,165 @@
+# Exercícios
+
+# Inteiros (int)
+# Escreva um programa que soma dois números inteiros inseridos pelo usuário.
+numero_01 = int(input("Insira um número inteiro: "))
+numero_02 = int(input("Insira outro número inteiro: "))
+resultado_soma = numero_01 + numero_02
+print("A soma dos números é:", resultado_soma)
+
+# Crie um programa que receba um número do usuário e calcule o resto da divisão desse número por 5.
+numero_01 = int(input("Insira um número inteiro: "))
+resultado_resto = numero_01 % 5
+print("O resto da divisão por 5 é:", resultado_resto)
+
+# Desenvolva um programa que multiplique dois números fornecidos pelo usuário e mostre o resultado.
+numero_01 = int(input("Insira um número inteiro: "))
+numero_02 = int(input("Insira outro número inteiro: "))
+resultado_multiplicacao = numero_01 * numero_02
+print(resultado_multiplicacao)
+
+# Faça um programa que peça dois números inteiros e imprima a divisão inteira do primeiro pelo segundo.
+numero_01 = int(input("Insira um número inteiro: "))
+numero_02 = int(input("Insira outro número inteiro: "))
+resultado = numero_01 // numero_02
+print(resultado)
+
+# Escreva um programa que calcule o quadrado de um número fornecido pelo usuário.
+num = int(input("Digite um número: "))
+resultado_quadrado = num**2
+print("O quadrado do número é:", resultado_quadrado)
+
+# Números de Ponto Flutuante (float)
+# Escreva um programa que receba dois números flutuantes e realize sua adição.
+numero_01 = float(input("Insira um número flutuante: "))
+numero_02 = float(input("Insira outro número flutuante: "))
+resultado_soma = numero_01 + numero_02
+print("A soma dos números é:", resultado_soma)
+
+# Crie um programa que calcule a média de dois números flutuantes fornecidos pelo usuário.
+numero_01 = float(input("Insira um número flutuante: "))
+numero_02 = float(input("Insira outro número flutuante: "))
+resultado_media = (numero_01 + numero_02) / 2
+print("A média dos números é:", resultado_media)
+
+# Desenvolva um programa que calcule a potência de um número (base e expoente fornecidos pelo usuário).
+base = float(input("Insira um número flutuante: "))
+expoente = float(input("Insira outro número flutuante: "))
+resultado_potencia = base**expoente
+print("A potência dos números é:", resultado_potencia)
+
+# Faça um programa que converta a temperatura de Celsius para Fahrenheit.
+celsius = float(input("Insira a temperatura em Celsius: "))
+resultado_fahrenheit = (celsius * 9 / 5) + 32
+print("A temperatura em Fahrenheit é:", resultado_fahrenheit)
+
+# Escreva um programa que calcule a área de um círculo, recebendo o raio como entrada.
+raio = float(input("Insira o raio do círculo: "))
+resultado_area = 3.14159 * raio**2
+print("A área do círculo é:", resultado_area)
+
+# Strings (str)
+# Escreva um programa que receba uma string do usuário e a converta para maiúsculas.
+texto = input("Digite um texto: ")
+texto.maiusculas = texto.upper()
+print("O texto em maiúsculas é:", texto.maiusculas)
+
+# Crie um programa que receba o nome completo do usuário e imprima o nome com todas as letras minúsculas.
+nome_completo = input("Digite seu nome completo: ")
+nome_minusculas = nome_completo.lower()
+print("Seu nome em minúsculas é:", nome_minusculas)
+
+# Desenvolva um programa que peça ao usuário para inserir uma frase e, em seguida, imprima esta frase sem espaços em branco no início e no final.
+frase = input("Digite uma frase: ")
+frase_sem_espacos = frase.strip()
+print("A frase sem espaços é:", frase_sem_espacos)
+
+# Faça um programa que peça ao usuário para digitar uma data no formato "dd/mm/aaaa" e, em seguida, imprima o dia, o mês e o ano separadamente.
+data = input("Digite uma data no formato dd/mm/aaaa: ")
+dia, mes, ano = data.split("/")
+print("Dia:", dia)
+print("Mês:", mes)
+print("Ano:", ano)
+
+# Escreva um programa que concatene duas strings fornecidas pelo usuário.
+string_01 = input("Digite uma string: ")
+string_02 = input("Digite outra string: ")
+texto_concatenado = string_01 + string_02
+print("A concatenação das strings é:", texto_concatenado)
+
+# Booleanos (bool)
+# Escreva um programa que avalie duas expressões booleanas inseridas pelo usuário e retorne o resultado da operação AND entre elas.
+valor1 = bool(input("Digite True ou False: "))
+valor2 = bool(input("Digite True ou False: "))
+resultado_and = valor1 and valor2
+print("O resultado da operação AND é:", resultado_and)
+
+# Crie um programa que receba dois valores booleanos do usuário e retorne o resultado da operação OR.
+valoror1 = bool(input("Digite True ou False: "))
+valoror2 = bool(input("Digite True ou False: "))
+resultado_or = valoror1 or valoror2
+print("O resultado da operação OR é:", resultado_or)
+
+# Desenvolva um programa que peça ao usuário para inserir um valor booleano e, em seguida, inverta esse valor.
+valorinverter = bool(input("Digite um valor booleano True ou False: "))
+resultado_inverter = not valorinverter
+print("O resultado da inversão é:", resultado_inverter)
+
+# Faça um programa que compare se dois números fornecidos pelo usuário são iguais.
+numerocompara1 = int(input("Digite um número inteiro: "))
+numerocompara2 = int(input("Digite outro número inteiro: "))
+resultado_comparacao = numerocompara1 == numerocompara2
+print("O resultado da comparação é:", resultado_comparacao)
+
+# Escreva um programa que verifique se dois números fornecidos pelo usuário são diferentes.
+numdif1 = int(input("Digite um número inteiro: "))
+numdif2 = int(input("Digite outro número inteiro: "))
+resultado_comparacao = numdif1 != numdif2
+print("O resultado da comparação é:", resultado_comparacao)
+
+
+# Listas (list)
+# Escreva um programa que crie uma lista vazia e, em seguida, adicione cinco números inteiros a ela.
+lista = []
+lista.append(int(input("Digite um número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+print(lista)
+
+# Crie um programa que receba cinco números do usuário e os armazene em uma lista.
+lista = []
+lista.append(int(input("Digite um número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+print(lista)
+
+# Desenvolva um programa que receba uma lista de números do usuário e imprima o maior número da lista.
+lista = []
+lista.append(int(input("Digite um número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+print(max(lista))
+
+# Faça um programa que receba uma lista de números do usuário e imprima a soma dos números da lista.
+lista = []
+lista.append(int(input("Digite um número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+print(sum(lista))
+
+# Escreva um programa que receba uma lista de números do usuário e imprima a média dos números da lista.
+lista = []
+lista.append(int(input("Digite um número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+lista.append(int(input("Digite outro número inteiro: ")))
+print(sum(lista) / len(lista))
